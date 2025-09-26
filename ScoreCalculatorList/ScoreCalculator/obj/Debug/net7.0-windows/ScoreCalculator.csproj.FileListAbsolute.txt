@@ -1,0 +1,16 @@
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\bin\Debug\net7.0-windows\ScoreCalculator.exe
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\bin\Debug\net7.0-windows\ScoreCalculator.deps.json
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\bin\Debug\net7.0-windows\ScoreCalculator.runtimeconfig.json
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\bin\Debug\net7.0-windows\ScoreCalculator.dll
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\bin\Debug\net7.0-windows\ScoreCalculator.pdb
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.Form1.resources
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.csproj.GenerateResource.cache
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.AssemblyInfoInputs.cache
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.AssemblyInfo.cs
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.csproj.CoreCompileInputs.cache
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.dll
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\refint\ScoreCalculator.dll
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.pdb
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ScoreCalculator.genruntimeconfig.cache
+C:\Users\cmbollinger1s\Desktop\C#\Review Exercises\ch08\ScoreCalculatorList\ScoreCalculator\obj\Debug\net7.0-windows\ref\ScoreCalculator.dll
